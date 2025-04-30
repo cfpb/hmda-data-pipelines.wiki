@@ -81,13 +81,13 @@ kedro run --runner=ThreadRunner --params=max_workers=6 --tags="2023_Filing_Seaso
 
 
 Params Explanation :
-- **aggregate_reports_path_for_year_2023** // output path for aggregate reports
-- **disclosure_reports_path_for_year_2023** // output path for disclosure reports
-- **report_2023**// value used to inject the {year} attributes throughout the yaml files. 
-- **max_workers** // max parallel piplines that can be created during kedro jobs. 
-- **use_lei_list**// only process disclosure reports for LEIs found in the list
-- **user_msa_list**// only process aggregate reports for MSA/MDs found in the list
-- **skip_existing_reports**// if a A&D report already exists in the target path don't create a new report
+- **aggregate_reports_path_for_year_2023** ( output path for aggregate reports)
+- **disclosure_reports_path_for_year_2023** ( output path for disclosure reports)
+- **report_2023** ( value used to inject the {year} attributes throughout the yaml files )
+- **max_workers** ( max parallel piplines that can be created during kedro jobs )
+- **use_lei_list** ( only process disclosure reports for LEIs found in the list)
+- **user_msa_list** (only process aggregate reports for MSA/MDs found in the list)
+- **skip_existing_reports** ( if a A&D report already exists in the target path don't create a new report)
 
 ```
 Scripts: 
