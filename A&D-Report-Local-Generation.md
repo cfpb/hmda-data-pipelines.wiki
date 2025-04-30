@@ -1,4 +1,4 @@
-1. Follow the directions outline [here](https://github.com/cfpb/hmda-data-pipelines?tab=readme-ov-file#kedro-environments) to get a local python evnrionment setup with kedro. 
+1. Follow the directions outlined [here](https://github.com/cfpb/hmda-data-pipelines?tab=readme-ov-file#kedro-environments) to get a local python environment setup with kedro. 
 
 2. While still in the root of the hmda-data-pipeline repository there are libraries that may need to be installed in addition to the list provided in the `requirements.txt` list 
 
@@ -7,7 +7,7 @@ pip install parquet
 pip install parquet-tools
 ```
 
-3. When generating a subset of the A&D reports , the kedro scripts reference a list of LEIs and MSA/MDs to target. Whether or not these lists are used in your operations. They still need to exists for these kedro operations to function localy. 
+3. When generating a subset of the A&D reports , the kedro scripts reference a list of LEIs and MSA/MDs to target. Whether or not these lists are used in your operations. They still need to exists for these kedro operations to function locally. 
 
 ```
 hmda-etl-pipeline/data/reports/aggregate/2023/lei_list.csv
