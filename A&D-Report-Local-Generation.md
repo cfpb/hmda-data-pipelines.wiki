@@ -1,6 +1,6 @@
-1.) Follow the directions outline [here](https://github.com/cfpb/hmda-data-pipelines?tab=readme-ov-file#kedro-environments) to get a local python evnrionment setup with kedro. 
+1. Follow the directions outline [here](https://github.com/cfpb/hmda-data-pipelines?tab=readme-ov-file#kedro-environments) to get a local python evnrionment setup with kedro. 
 
-2.) While still in the root of the hmda-data-pipeline repository there are libraries that may need to be installed in addition to the list provided in the `requirements.txt` list 
+2. While still in the root of the hmda-data-pipeline repository there are libraries that may need to be installed in addition to the list provided in the `requirements.txt` list 
 
 ```
 pip install parquet
@@ -60,7 +60,7 @@ pg_cbsa_county_name_{year}:
       layer: Dev Postgres
 ```
 
-6.) There's a bug with running Kedro locally as environment variables defined in the local `globals.yaml` aren't found when kicking off Kedro jobs. So these values will have to be passed through the CLI command. 
+6. There's a bug with running Kedro locally as environment variables defined in the local `globals.yaml` aren't found when kicking off Kedro jobs. So these values will have to be passed through the CLI command. 
 ```
 hmda-etl-pipeline/conf/local/globals.yml
 ```
